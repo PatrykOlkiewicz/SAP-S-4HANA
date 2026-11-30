@@ -1,10 +1,10 @@
-# Automated Backflush in Production Order Confirmation (SAP S/4HANA)
+# Automated Backflush in Production Order Confirmation
 
 ---
 
 ## 1. Business Purpose
 
-This repository documents an end-to-end **Backflush** scenario in SAP S/4HANA (Plant `KE01`, Controlling Area `POKE`, Order Type `PP01`). Backflushing automates component consumption by posting Goods Issue (Movement Type **`261`**) in the background at the exact moment a production operation is confirmed in **`CO11N`**, eliminating manual `MIGO` withdrawals for high-volume or shop-floor components. Combined with Automatic Goods Receipt (Movement Type **`101`**), a single confirmation simultaneously consumes raw materials and posts finished goods into unrestricted stock.
+This repository documents an end-to-end **Backflush** scenario. Backflushing automates component consumption by posting Goods Issue (Movement Type **`261`**) in the background at the exact moment a production operation is confirmed in **`CO11N`**, eliminating manual `MIGO` withdrawals for high-volume or shop-floor components. Combined with Automatic Goods Receipt (Movement Type **`101`**), a single confirmation simultaneously consumes raw materials and posts finished goods into unrestricted stock.
 
 ---
 
